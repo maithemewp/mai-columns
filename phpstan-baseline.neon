@@ -1,0 +1,13 @@
+parameters:
+	ignoreErrors:
+		-
+			message: '#^Constant MAI_COLUMNS_DIR not found\.$#'
+			identifier: constant.notFound
+			count: 1
+			path: includes/Blocks/Column.php
+
+		-
+			message: '#^Constant MAI_COLUMNS_DIR not found\.$#'
+			identifier: constant.notFound
+			count: 1
+			path: includes/Blocks/Columns.php
