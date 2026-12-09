@@ -3,12 +3,11 @@ Updated: 2026-12-08 by Claude (Opus 5.5)
 
 ## Now
 
-No tag yet. The header says 0.2.0 and CHANGES.md lists it as unreleased; PUC 6.0 is on `develop`. `develop` carries the fleet "current and consistent" pass: `@wordpress/scripts` 37, `@wordpress/icons` 21, `@dnd-kit/sortable` 10 with `@dnd-kit/core` 6.3, `react-select` 5.10 and a fresh build; the unused `@dnd-kit/modifiers` and `sass` removed; PHPStan at level 5 with a day-one baseline (2 errors); `config.platform.php` pinned to `Requires PHP` 8.2; the fleet exclusion list in `.distignore` and `.gitattributes`; `mai-sites.json` gitignored.
+0.2.0 is the first tagged release (tag `0.2.0`): the rebuilt arrangement resolver, container-query buckets, the new block supports, updates from GitHub tags (PUC 6.0), `@wordpress/scripts` 37 with a fresh build, PHPStan level 5, and the fleet files. `@dnd-kit/utilities` is now a declared dependency (same locked 3.2.2, build byte-identical). Smoke-tested on a local copy before release: a two-column block loaded valid, dragging a Wide size reordered it, and the order held after save and reload with no JS errors. Three staging sites run older develop builds with no server edits; the gitignored `mai-sites.json` lists them for `mai-sites push`.
 
 ## Next
 
-- Release from the Group B walk of the fleet plan, when Mike approves it.
-- `src/components/SelectSortableItem.js` imports `@dnd-kit/utilities`, which is not a direct dependency (it arrives through `@dnd-kit/sortable`). Add it to `dependencies` if Mike agrees.
+- Nothing queued.
 
 ## Blocked / waiting on
 
