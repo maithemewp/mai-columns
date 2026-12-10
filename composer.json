@@ -1,4 +1,8 @@
 {
+    "name": "maithemewp/mai-columns",
+    "description": "Repeatable, per-width column arrangements with simple and complex layouts.",
+    "type": "wordpress-plugin",
+    "license": "GPL-2.0-or-later",
     "require": {
         "yahnis-elsts/plugin-update-checker": "^6"
     },
@@ -26,7 +30,6 @@
         "stan": "phpstan analyse --memory-limit=1G"
     },
     "config": {
-        "autoloader-suffix": "MaiColumns",
         "platform": {
             "php": "8.2"
         }

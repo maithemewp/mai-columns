@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "b53d00ad7654de9186098326e759a4de",
+    "content-hash": "0c29c39353caec5ead630006c4a69451",
     "packages": [
         {
             "name": "yahnis-elsts/plugin-update-checker",

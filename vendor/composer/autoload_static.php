@@ -4,7 +4,7 @@
 
 namespace Composer\Autoload;
 
-class ComposerStaticInitMaiColumns
+class ComposerStaticInit0c29c39353caec5ead630006c4a69451
 {
     public static $files = array (
         'd7b84b18862ca404853ecae4a88762f0' => __DIR__ . '/..' . '/yahnis-elsts/plugin-update-checker/load-v6p0.php',
@@ -17,7 +17,7 @@ class ComposerStaticInitMaiColumns
     public static function getInitializer(ClassLoader $loader)
     {
         return \Closure::bind(function () use ($loader) {
-            $loader->classMap = ComposerStaticInitMaiColumns::$classMap;
+            $loader->classMap = ComposerStaticInit0c29c39353caec5ead630006c4a69451::$classMap;
 
         }, null, ClassLoader::class);
     }
