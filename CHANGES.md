@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.2.1 (12/9/26)
+* Fixed: Mai Columns no longer crashes a site that also runs Mai Display Taxonomy. The two plugins had the same Composer autoloader name.
+
 ## 0.2.0 (12/9/26)
 * Added: Border supports (color/radius/style/width) on both blocks.
 * Added: Typography (font-family/weight/style/transform/decoration/letter-spacing + size/line-height), shadow, gradient/heading/button color, and client-navigation supports on both blocks — parity with core/columns. These use the `__experimental*` keys by design; see `docs/block-supports-keys.md` for why and when to flip them.

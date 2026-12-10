@@ -4,7 +4,7 @@ Tags:              block, columns, layout, flexbox, container queries
 Requires at least: 7.0
 Requires PHP:      8.2
 Tested up to:      7.0
-Stable tag:        0.2.0
+Stable tag:        0.2.1
 License:           GPL-2.0-or-later
 License URI:       https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -70,6 +70,9 @@ from theme.json; classic themes use the block's own defaults.
 5. Nested columns measure their own container and stack when their column is narrow, even on desktop.
 
 == Changelog ==
+
+= 0.2.1 =
+* Fixed: Mai Columns no longer crashes a site that also runs Mai Display Taxonomy. The two plugins had the same Composer autoloader name.
 
 = 0.2.0 =
 * Fixed: Row composition follows the arrangement, never content — a fill
