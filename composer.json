@@ -26,6 +26,7 @@
         "stan": "phpstan analyse --memory-limit=1G"
     },
     "config": {
+        "autoloader-suffix": "MaiColumns",
         "platform": {
             "php": "8.2"
         }
