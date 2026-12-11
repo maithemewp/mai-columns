@@ -4,7 +4,7 @@
  * Description:       Repeatable, per-width column arrangements with simple and complex layouts.
  * Requires at least: 7.0
  * Requires PHP:      8.2
- * Version:           0.2.1
+ * Version:           0.2.2
  * Author:            BizBudding
  * Author URI:        https://bizbudding.com
  * License:           GPL-2.0-or-later

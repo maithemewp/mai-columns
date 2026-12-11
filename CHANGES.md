@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.2.2 (12/11/26)
+* Fixed: Mai Columns no longer risks crashing a site when another plugin asks Composer which packages are installed.
+
 ## 0.2.1 (12/9/26)
 * Fixed: Mai Columns no longer crashes a site that also runs Mai Display Taxonomy. The two plugins had the same Composer autoloader name.
 
