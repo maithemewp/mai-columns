@@ -3,6 +3,7 @@
  * Plugin Name:       Mai Columns
  * Description:       Repeatable, per-width column arrangements with simple and complex layouts.
  * Requires at least: 7.0
+ * Tested up to:      7.2
  * Requires PHP:      8.2
  * Version:           0.2.2
  * Author:            BizBudding
