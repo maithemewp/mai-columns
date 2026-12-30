@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.2.3 (TBD)
+* Fixed: On PHP older than 8.2 the plugin now turns itself off with a notice in the Dashboard, instead of taking the whole site down.
+
 ## 0.2.2 (12/11/26)
 * Fixed: Mai Columns no longer risks crashing a site when another plugin asks Composer which packages are installed.
 
