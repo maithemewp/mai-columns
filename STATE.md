@@ -1,7 +1,9 @@
 # State
-Updated: 2026-12-11 by Claude (Opus 5.5)
+Updated: 2026-12-30 by Claude (Opus 5.6)
 
 ## Now
+
+0.2.3 is released (tag `0.2.3`): on PHP older than 8.2 the plugin turns itself off with a Dashboard notice instead of a fatal. @wordpress/scripts moved to 38.0.1 and @wordpress/icons to 21.2.1, and only the block.json versions changed in build/.
 
 0.2.2 ships the committed `vendor/composer/installed.php` (fleet decision of 2026-12-10, see the mai-plugin-conventions skill), so `Composer\InstalledVersions` never fails to find its data file when this plugin's copy of the class wins. Released through the mai-plugin-updates gate: audit, fresh build (only the block.json versions changed), tests, PHPStan, guard check, smoke test on a local copy.
 
