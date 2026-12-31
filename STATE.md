@@ -1,9 +1,11 @@
 # State
-Updated: 2026-12-11 by Claude (Opus 5.5)
+Updated: 2026-12-30 by Claude (Opus 5.6)
 
 ## Now
 
-0.2.2 ships the committed `vendor/composer/installed.php` (fleet decision of 2026-12-10, see the mai-plugin-scaffold skill), so `Composer\InstalledVersions` never fails to find its data file when this plugin's copy of the class wins. Released through the mai-bulk-update gate: audit, fresh build (only the block.json versions changed), tests, PHPStan, guard check, smoke test on a local copy.
+0.2.3 is released (tag `0.2.3`): on PHP older than 8.2 the plugin turns itself off with a Dashboard notice instead of a fatal. @wordpress/scripts moved to 38.0.1 and @wordpress/icons to 21.2.1, and only the block.json versions changed in build/.
+
+0.2.2 ships the committed `vendor/composer/installed.php` (fleet decision of 2026-12-10, see the mai-plugin-conventions skill), so `Composer\InstalledVersions` never fails to find its data file when this plugin's copy of the class wins. Released through the mai-plugin-updates gate: audit, fresh build (only the block.json versions changed), tests, PHPStan, guard check, smoke test on a local copy.
 
 0.2.1 gave the Composer autoloader its own name. `composer.json` now has a package name, `maithemewp/mai-columns`, like the fleet's other named plugins, and the autoloader was regenerated once, so Composer named it from that fingerprint: `ComposerAutoloaderInit0c29c39353caec5ead630006c4a69451`. Before, it shared `ComposerAutoloaderInitf732a3962f03f6a00bb7366ebcdfb76e` with Mai Display Taxonomy, because both plugins started from the same one-line `composer.json`, and a site running both stopped with "Cannot redeclare class". Checked by loading both on a local copy. Tagged `0.2.1` without the release gate, and its tag message lost the `## 0.2.1` heading because it was made without `--cleanup=verbatim`.
 
@@ -19,7 +21,6 @@ Nothing.
 
 ## Verify
 
-- `zsh ~/Plugins/.agents/audit.sh mai-columns` prints only the plugin name, or remaining Dependabot alerts with their reason.
 - `php tests/harness/arrangement-resolver.php` (14 pass) and `node --test tests/js/arrangement.test.mjs` (14 pass).
 - `composer install && composer stan` reports no errors (in a throwaway copy, so committed `vendor/` stays prod-only).
 - `php <deployable-guard v1>/bin/deployable-guard check --root=.` prints OK.
